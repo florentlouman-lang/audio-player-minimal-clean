@@ -1,0 +1,5 @@
+body { font-family: sans-serif; padding: 20px; background: #fafafa; color:#222; }
+h1 { font-size: 1.4rem; margin-bottom: 1rem; }
+.controls button { margin-right: 10px; }
+label { display: block; margin-top: 1rem; }
+input[type=range] { width: 300px; }

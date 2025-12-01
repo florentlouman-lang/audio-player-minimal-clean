@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Lecteur Audio Granulaire</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script src="https://unpkg.com/tone@14.8.49/build/Tone.js"></script>
+</head>
+<body>
+  <h1>Lecteur Audio Granulaire</h1>
+
+  <input id="fileInput" type="file" accept="audio/*">
+
+  <div class="controls">
+    <button id="playBtn" disabled>Lecture</button>
+    <button id="pauseBtn" disabled>Pause</button>
+    <button id="stopBtn" disabled>Stop</button>
+  </div>
+
+  <label>Vitesse
+    <input id="speedSlider" type="range" min="0.25" max="4" step="0.01" value="1">
+  </label>
+
+  <label>Hauteur (semi-tons)
+    <input id="pitchSlider" type="range" min="-12" max="12" step="1" value="0">
+  </label>
+
+  <script src="src/script.js"></script>
+</body>
+</html>
